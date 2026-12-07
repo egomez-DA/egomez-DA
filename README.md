@@ -1,3 +1,5 @@
+<p align="center"> <img src="banner.svg" alt="Erika Gomez | Analista de datos. Ingeniera geofísica. Datos operativos → decisiones" width="100%"> </p>
+
 #  ¡Hola, soy Erika Gómez!👋
 
 Analista de Datos | Ingeniera Geofísica | SQL, Python y Power BI
