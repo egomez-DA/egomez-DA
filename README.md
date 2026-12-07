@@ -1,4 +1,6 @@
-<p align="center"> <img src="banner.svg" alt="Erika Gomez | Analista de datos. Ingeniera geofísica. Datos operativos → decisiones" width="100%"> </p>
+<p align="center">
+  <img src="banner-idea2.svg" alt="Erika Gomez | Analista de datos. Datos operativos → decisiones" width="100%">
+</p>
 
 #  ¡Hola, soy Erika Gómez!👋
 
